@@ -96,7 +96,7 @@ grep -o '<[^/>]*accountbalances.accountNumber[^>]*>[^<]*' sent.xbrl | wc -l
 
 The same with `positionName` and `amount` lists the rest. For each position the accounts must add up to its amount, and every amount must equal the answer sheet. Then file record, data and a screenshot, and log them with `matter_update`. If something is missing, say so plainly and offer a correction.
 
-Next come corporate tax and trade tax in ELSTER (`online-forms`).
+Next come corporate tax and trade tax in ELSTER (`company-tax-returns`).
 
 ## Correcting a sent E-Bilanz
 
