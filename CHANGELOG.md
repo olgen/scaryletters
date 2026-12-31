@@ -2,7 +2,7 @@
 
 What changed in ScaryLetters (called "admin assistant" until 0.25), newest first. Your Claude app installs new versions by itself (see "Install" in the README); "set up ScaryLetters" or "what's new in ScaryLetters?" shows you what the new version brought.
 
-## Unreleased
+## 0.31.0 (2026-12-31)
 
 - New: annual accounts for a small company. From your bank statements and invoices the assistant prepares the balance sheet, the profit and loss account and a workbook with every booking, for a company in liquidation also the opening balance sheet. All figures come from one file in your folder, so the calculation can be repeated and checked at any time. It stops if a bank transaction isn't booked or a balance doesn't match the bank. You decide every judgement and approve the result; nothing is signed, sent or filed by itself. Say "prepare the annual accounts for my company".
 
