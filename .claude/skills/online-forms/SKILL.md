@@ -32,6 +32,7 @@ Read the profile, `preferences.md` and the matter note. Write an answer sheet in
 - **Check a text field's length limit before drafting its text** (the input's `maxLength`). On the ELSTER form above: 200 characters for the description of the work, 100 for shareholdings, 51 for the profession.
 - **Read every page back after saving it**, from the page as it loads again, not from what you typed.
 - **A preselected option is a choice too.** Keep a list of every choice the user did not make themselves (yours and the form's defaults), each with one line on why and what it means.
+- **What a page lists is not always what gets sent.** If the site offers a preview or a file of the transmission, check that before the user sends, and count lists (accounts, attachments, entries) against your sheet.
 - **Stay off a page while the user is typing on it.**
 
 On ELSTER:
@@ -60,7 +61,7 @@ When they say they are done: read those pages back, run the check, open the over
 
 - **"Sent" is what the page shows, not what the user says.** Look for the confirmation (ELSTER: "Versandbestätigung" with a Transferticket and the time). If the overview with the send button is still there, nothing was sent: say so plainly.
 - **Proof.** Save a screenshot of the confirmation into the matter folder. Then get the transmission record (ELSTER: "Meine Formulare", "Übermittelte Formulare", open the entry, "Herunterladen", PDF). A download raises a save dialog you cannot see or answer: ask the user to save into Downloads, then read the file (pages, ticket, time, values) and move it into the matter folder, e.g. `YYYY-MM-DD ELSTER Übertragungsprotokoll <Form>.pdf`.
-- **The record wins.** Compare it with your sheet and add a "Sent" section to the sheet saying when, with which ticket, and what differs from the preparation.
+- **The record wins.** Compare it, and the transmitted data if the site offers them, with your sheet and add a "Sent" section to the sheet saying when, with which ticket, and what differs from the preparation.
 - **Matter:** with `matter_update` set it to waiting for the other side, with the date to look for an answer, remove the draft's `deadline`, and log time and ticket.
 - **Profile:** put what will be needed again into the entity's `profile.md`, not only into the matter: tax office and numbers, the refund account, qualifications, the list of shareholdings.
 - **Tell the user what comes next** and how the answer arrives (letter or the portal's inbox). A notice in the ELSTER inbox can start a deadline whether or not it was read, so the e-mail address in their ELSTER account should be one they read.
