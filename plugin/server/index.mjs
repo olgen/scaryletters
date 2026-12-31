@@ -266627,6 +266627,11 @@ function changelogText() {
 
 What changed in ScaryLetters (called "admin assistant" until 0.25), newest first. Your Claude app installs new versions by itself (see "Install" in the README); "set up ScaryLetters" or "what's new in ScaryLetters?" shows you what the new version brought.
 
+## 0.32.0 (2026-12-31)
+
+- New: the E-Bilanz, the electronic balance sheet a company sends to the German tax office. The assistant brings your figures and accounts into eBilanz-Online, checks them and prepares corrections; you type the tax number and send it yourself. It makes sure that every single account is included, which is mandatory for years from 2025 and easy to miss on that website. Say "prepare the E-Bilanz for my company".
+- Changed: with online forms, the assistant also compares what was really sent with what you prepared, if the website lets you save it.
+
 ## 0.31.0 (2026-12-31)
 
 - New: annual accounts for a small company. From your bank statements and invoices the assistant prepares the balance sheet, the profit and loss account and a workbook with every booking, for a company in liquidation also the opening balance sheet. All figures come from one file in your folder, so the calculation can be repeated and checked at any time. It stops if a bank transaction isn't booked or a balance doesn't match the bank. You decide every judgement and approve the result; nothing is signed, sent or filed by itself. Say "prepare the annual accounts for my company".
@@ -266849,6 +266854,11 @@ The first version shared with others.
 `) return `# Changelog
 
 What changed in ScaryLetters (called "admin assistant" until 0.25), newest first. Your Claude app installs new versions by itself (see "Install" in the README); "set up ScaryLetters" or "what's new in ScaryLetters?" shows you what the new version brought.
+
+## 0.32.0 (2026-12-31)
+
+- New: the E-Bilanz, the electronic balance sheet a company sends to the German tax office. The assistant brings your figures and accounts into eBilanz-Online, checks them and prepares corrections; you type the tax number and send it yourself. It makes sure that every single account is included, which is mandatory for years from 2025 and easy to miss on that website. Say "prepare the E-Bilanz for my company".
+- Changed: with online forms, the assistant also compares what was really sent with what you prepared, if the website lets you save it.
 
 ## 0.31.0 (2026-12-31)
 
@@ -271125,7 +271135,7 @@ if (process.argv[2] === "index-documents") {
   await indexInBackground();
   process.exit(0);
 }
-var VERSION = "0.31.0";
+var VERSION = "0.32.0";
 function text3(value) {
   const body = typeof value === "string" ? value : JSON.stringify(value, null, 2);
   return { content: [{ type: "text", text: body }] };
