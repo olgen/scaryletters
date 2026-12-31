@@ -187,7 +187,8 @@ export function bodyToContent(body: string): Content[] {
 // ---- Rendering ----
 
 let printer: PdfPrinter | undefined;
-function getPrinter() {
+/** The PDF printer with the bundled Roboto font. */
+export function getPrinter() {
   if (printer) return printer;
   const v = vfsFonts as unknown as Record<string, unknown>;
   const files = ((v.pdfMake as { vfs?: unknown })?.vfs ?? v.vfs ?? v) as Record<string, string>;

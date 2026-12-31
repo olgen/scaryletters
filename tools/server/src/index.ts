@@ -51,6 +51,7 @@ import * as cleanup from "./mail-cleanup.ts";
 import { matterSuggestion, notesEdit, registerMatterTools } from "./matters-tools.ts";
 import { registerMigrationTools } from "./migrate-tools.ts";
 import { registerGraphTools } from "./graph-tools.ts";
+import { registerAccountsTools } from "./accounts-files.ts";
 import { indexInBackground } from "./index-check.ts";
 
 // Started by the hook index-documents.mjs, not as a tool server.
@@ -717,6 +718,7 @@ server.registerTool(
 registerMatterTools(server, run);
 registerMigrationTools(server, run);
 registerGraphTools(server, run);
+registerAccountsTools(server, run);
 
 // ---------------------------------------------------------------- mail
 
