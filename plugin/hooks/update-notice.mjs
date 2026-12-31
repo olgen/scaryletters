@@ -30,6 +30,10 @@ function changelogText() {
 
 What changed in ScaryLetters (called "admin assistant" until 0.25), newest first. Your Claude app installs new versions by itself (see "Install" in the README); "set up ScaryLetters" or "what's new in ScaryLetters?" shows you what the new version brought.
 
+## 0.31.0 (2026-12-31)
+
+- New: annual accounts for a small company. From your bank statements and invoices the assistant prepares the balance sheet, the profit and loss account and a workbook with every booking, for a company in liquidation also the opening balance sheet. All figures come from one file in your folder, so the calculation can be repeated and checked at any time. It stops if a bank transaction isn't booked or a balance doesn't match the bank. You decide every judgement and approve the result; nothing is signed, sent or filed by itself. Say "prepare the annual accounts for my company".
+
 ## 0.30.0 (2026-12-25)
 
 - New: you decide where the assistant keeps what it knows. The setup finds the cloud folders on your Mac (several Google Drives, iCloud Drive and others) and asks which one to use. If you already use ScaryLetters, nothing changes unless you want it to.
@@ -248,6 +252,10 @@ The first version shared with others.
 `) return `# Changelog
 
 What changed in ScaryLetters (called "admin assistant" until 0.25), newest first. Your Claude app installs new versions by itself (see "Install" in the README); "set up ScaryLetters" or "what's new in ScaryLetters?" shows you what the new version brought.
+
+## 0.31.0 (2026-12-31)
+
+- New: annual accounts for a small company. From your bank statements and invoices the assistant prepares the balance sheet, the profit and loss account and a workbook with every booking, for a company in liquidation also the opening balance sheet. All figures come from one file in your folder, so the calculation can be repeated and checked at any time. It stops if a bank transaction isn't booked or a balance doesn't match the bank. You decide every judgement and approve the result; nothing is signed, sent or filed by itself. Say "prepare the annual accounts for my company".
 
 ## 0.30.0 (2026-12-25)
 
@@ -655,7 +663,7 @@ if (process.argv[2] === "check") {
     const input = JSON.parse(raw);
     refresh();
     if (input.hook_event_name === "PostToolUse" && !input.agent_id) {
-      const additionalContext = updateNotice("0.30.0");
+      const additionalContext = updateNotice("0.31.0");
       if (additionalContext) process.stdout.write(JSON.stringify({ hookSpecificOutput: { hookEventName: "PostToolUse", additionalContext } }));
     }
   } catch {
