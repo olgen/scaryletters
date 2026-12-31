@@ -165,7 +165,7 @@ Rules for the local folder:
 
 **Expenses.** Invoices and receipts of a company go into its `Expenses/<year>` folder with an index: follow the `expenses` skill (from scans and mail).
 
-**Annual accounts.** Preparing, recalculating or checking a company's Jahresabschluss: follow the `annual-accounts` skill (tool `accounts_build`). Sending the balance sheet to the tax office (E-Bilanz, eBilanz-Online): the `e-bilanz` skill.
+**Annual accounts.** Preparing, recalculating or checking a company's Jahresabschluss: follow the `annual-accounts` skill (tool `accounts_build`). Sending the balance sheet to the tax office (E-Bilanz, eBilanz-Online): the `e-bilanz` skill. The company's yearly returns for corporate tax, trade tax and VAT, and correcting one: the `company-tax-returns` skill.
 
 **Bills.** For an invoice (scan or mail attachment), read payee, IBAN, amount, invoice and customer numbers, invoice and due date from the document itself; if it says the amount is collected by direct debit (Lastschrift, Einzug), note the creditor id and mandate instead.
 - *Is it paid?* `bill_status` with what the bill gives (amount, references, IBAN, payee, invoice date) matches it against the bank transactions (`bank_accounts` shows which accounts are connected; if none is, or the consent expired, the `bank-setup` skill connects one). Only `paid` counts as paid; for `ambiguous` or `possible` show the candidates and ask. Direct debits are paid when the debit shows up: never prepare a transfer for them. A bill found paid is closed or marked paid in its matter.

@@ -7,7 +7,7 @@ description: Prepare, recalculate or review the annual accounts (Jahresabschluss
 
 All figures come from one file, the **books** (`books.yaml`): chart of accounts, opening balances, invoices, year-end entries, and rules for the bank statements. The tool `accounts_build` calculates everything else and checks it. Never work out a figure by hand and never correct one in a PDF or workbook: change the books and calculate again.
 
-For small companies with few bookings, in German commercial-law layout (HGB, short form). Not covered: payroll, stock, foreign currency, consolidated accounts, the E-Bilanz (`e-bilanz` skill) and tax returns (`online-forms`).
+For small companies with few bookings, in German commercial-law layout (HGB, short form). Not covered: payroll, stock, foreign currency, consolidated accounts, the E-Bilanz (`e-bilanz` skill) and tax returns (`company-tax-returns` skill).
 
 ## Who decides
 

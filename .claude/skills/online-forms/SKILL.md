@@ -7,7 +7,7 @@ description: Fill in official forms on websites in a browser - above all ELSTER,
 
 A form sent to an authority is a statement in the user's name, usually with a line like "to the best of my knowledge". These sites have no connector: you work in the built-in browser (without one, Claude in Chrome), in the user's own sign-in. The user logs in themselves (ELSTER: certificate file and its password); if you are logged out, ask them to. Never sign them out.
 
-What this skill says about ELSTER was observed in one session in December 2026, on the "Fragebogen zur steuerlichen Erfassung für Einzelunternehmen". Sites change: if a page doesn't behave as described, trust what you see.
+A company's yearly tax returns: read `company-tax-returns` too. What this skill says about ELSTER was observed in December 2026, on the "Fragebogen zur steuerlichen Erfassung für Einzelunternehmen" and on a company's tax returns. Sites change: if a page doesn't behave as described, trust what you see.
 
 ## Who does what
 
@@ -43,6 +43,9 @@ On ELSTER:
 - Some fields wake up only after another one is set: choose the Land before a tax number can be typed.
 - "Prüfen" runs ELSTER's own check and sends nothing. Run it after every change. It does not complain about empty optional fields such as a missing tax ID or IBAN, so compare with your sheet yourself.
 - After the check, "Weiter" only opens the overview ("Formular absenden"). The send button is at its bottom and belongs to the user.
+- Leaving an incomplete page opens a notice: "Später korrigieren" goes on and keeps the gap (right for a tax number the user still has to type), "Jetzt korrigieren" stays on the page.
+- To repeat or correct a form sent from the same account, open it under "Übermittelte Formulare" and choose "Diese Daten in neues Formular übernehmen". It copies the tax number too. Check the year it suggests.
+- "Meine Profile" can hold a tax profile with the tax number, which fills forms in advance. The page names income tax and monthly VAT returns; whether it works for others was not tested. The user creates it.
 - A control inside a closed section or an unselected tab can't be clicked: open the section first.
 - Attachments are PDFs, uploaded on the last pages. Name the attachment in the field for further documents.
 

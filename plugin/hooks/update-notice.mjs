@@ -30,6 +30,11 @@ function changelogText() {
 
 What changed in ScaryLetters (called "admin assistant" until 0.25), newest first. Your Claude app installs new versions by itself (see "Install" in the README); "set up ScaryLetters" or "what's new in ScaryLetters?" shows you what the new version brought.
 
+## 0.33.0 (2026-12-31)
+
+- New: a small company's yearly tax returns in ELSTER: corporate tax, trade tax and VAT, also for a company in liquidation. The assistant works out the taxable result from your annual accounts, checks every bill for input VAT (is it really addressed to your company, was it already deducted last year, does the supplier's VAT fall on you?) and fills in the forms; you type the tax number and send. It also prepares corrected returns and tells you how much you really still owe. Say "prepare the tax returns for my company".
+- Changed: with ELSTER forms, the assistant can start from a form you sent earlier instead of typing everything again.
+
 ## 0.32.0 (2026-12-31)
 
 - New: the E-Bilanz, the electronic balance sheet a company sends to the German tax office. The assistant brings your figures and accounts into eBilanz-Online, checks them and prepares corrections; you type the tax number and send it yourself. It makes sure that every single account is included, which is mandatory for years from 2025 and easy to miss on that website. Say "prepare the E-Bilanz for my company".
@@ -257,6 +262,11 @@ The first version shared with others.
 `) return `# Changelog
 
 What changed in ScaryLetters (called "admin assistant" until 0.25), newest first. Your Claude app installs new versions by itself (see "Install" in the README); "set up ScaryLetters" or "what's new in ScaryLetters?" shows you what the new version brought.
+
+## 0.33.0 (2026-12-31)
+
+- New: a small company's yearly tax returns in ELSTER: corporate tax, trade tax and VAT, also for a company in liquidation. The assistant works out the taxable result from your annual accounts, checks every bill for input VAT (is it really addressed to your company, was it already deducted last year, does the supplier's VAT fall on you?) and fills in the forms; you type the tax number and send. It also prepares corrected returns and tells you how much you really still owe. Say "prepare the tax returns for my company".
+- Changed: with ELSTER forms, the assistant can start from a form you sent earlier instead of typing everything again.
 
 ## 0.32.0 (2026-12-31)
 
@@ -673,7 +683,7 @@ if (process.argv[2] === "check") {
     const input = JSON.parse(raw);
     refresh();
     if (input.hook_event_name === "PostToolUse" && !input.agent_id) {
-      const additionalContext = updateNotice("0.32.0");
+      const additionalContext = updateNotice("0.33.0");
       if (additionalContext) process.stdout.write(JSON.stringify({ hookSpecificOutput: { hookEventName: "PostToolUse", additionalContext } }));
     }
   } catch {
